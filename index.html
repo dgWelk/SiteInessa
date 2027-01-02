@@ -384,12 +384,6 @@
         </div>
     </section>
 
-    <section class="interactive-section reveal">
-        <h2 class="section-title" style="font-size: 1.8rem; margin-bottom: 1.5rem;">Хочешь ещё комплимент?</h2>
-        <button class="btn" id="loveBtn">Нажми на меня 💌</button>
-        <div class="compliment-box" id="complimentText"></div>
-    </section>
-
     <footer>
         Сделано с любовью и самыми тёплыми мыслями о тебе ✨
     </footer>
@@ -412,16 +406,6 @@
         document.querySelectorAll('.polaroid, .reveal').forEach(el => {
             observer.observe(el);
         });
-
-        const compliments = [
-            "На том балу ты была поистине настоящей принцессой ✨",
-            "Тот танец с тобой — самый яркий момент в моей жизни 👑",
-            "С тобой моя жизнь сияет самыми яркими красками! 🌈",
-            "У тебя самая очаровательная улыбка на свете!",
-            "Твои глаза — как отдельная вселенная ✨",
-            "Ты невероятно красивая, даже когда просто смотришь в камеру.",
-            "Спасибо, что делаешь каждый мой день ярче и теплее!"
-        ];
 
         const btn = document.getElementById('loveBtn');
         const complimentBox = document.getElementById('complimentText');
